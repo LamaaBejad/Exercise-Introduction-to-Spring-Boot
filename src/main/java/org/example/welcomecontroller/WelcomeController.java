@@ -36,7 +36,7 @@ public class WelcomeController {
     // ages
     @GetMapping("/ages")
     public int[] getAges() {
-        int[] ages = {19, 22, 24, 26, 28};
+        int[] ages = {23, 22, 24, 26, 28};
         return ages;
     }
 
